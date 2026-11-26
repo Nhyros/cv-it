@@ -1,4 +1,4 @@
-import { advices } from "../../data/advices";
+import { advices } from "./advices";
 
 export default function AdviceWrapper(
 {field}: { field: keyof typeof advices})

@@ -6,9 +6,9 @@ import type {
 } from "react-hook-form";
 import { useFieldArray } from "react-hook-form";
 
-import type { TCvSchema } from "../../types";
-import { arrayFieldNames } from "../../data/schemaFields";
-import { formatLabel } from "../../lib/utils";
+import type { TCvSchema } from "./cvSchema";
+import { arrayFieldNames } from "./schemaFields";
+import { formatLabel } from "../../shared/utils/formatLabel";
 import AdviceWrapper from "./AdviceWrapper";
 
 type ArrayField = keyof typeof arrayFieldNames;

@@ -1,4 +1,4 @@
-import type { TCvSchema } from "../../types";
+import type { TCvSchema } from "./cvSchema";
 import type {
   Control,
   FieldErrors,

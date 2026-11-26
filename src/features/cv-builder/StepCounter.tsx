@@ -1,4 +1,4 @@
-import { formatLabel } from "../../lib/utils";
+import { formatLabel } from "../../shared/utils/formatLabel";
 type StepCounterProps<T extends readonly string[]> = {
   currentStep: T[number];
   stepIndex: number;

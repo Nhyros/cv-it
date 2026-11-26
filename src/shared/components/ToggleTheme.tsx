@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Sun, Moon} from "lucide-react";
-import {useLocalStorage} from '../lib/hooks'
+import { useLocalStorage } from "../hooks/useLocalStorage";
 
 export default function ToggleTheme(){
 

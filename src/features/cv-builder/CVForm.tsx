@@ -1,14 +1,14 @@
 import { useForm} from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import type { TCvSchema } from "../../types";
-import { cvSchema } from "../../types";
-import { useLocalStorage } from "../../lib/hooks";
+import type { TCvSchema } from "./cvSchema";
+import { cvSchema } from "./cvSchema";
+import { useLocalStorage } from "../../shared/hooks/useLocalStorage";
 import PersonalInfo from "./PersonalInfo";
 import StepCounter from "./StepCounter";
 import Career from "./Career";
 import SkillsAndLanguages from "./SkillsAndLanguages";
 
-export default function CvSchema() {
+export default function CVForm() {
   
 const stepFields = {
   personalInfo: ["name", "careerTitle", "age", "email", "linkedin", "address"],

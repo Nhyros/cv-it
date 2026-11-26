@@ -1,7 +1,7 @@
 import {Route, Routes } from "react-router-dom";
-import Header from "./components/Header";
-import Body from "./components/Body";
-import CvSchema from "./components/schema/cvSchema";
+import Header from "./shared/components/Header";
+import Body from "./features/landing/Body";
+import CVForm from "./features/cv-builder/CVForm";
 
 export default function App() {
   return (
@@ -9,7 +9,7 @@ export default function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Body />} />
-        <Route path="/cvSchema" element={<CvSchema />} />
+        <Route path="/cvSchema" element={<CVForm />} />
       </Routes>
     </div>
   );

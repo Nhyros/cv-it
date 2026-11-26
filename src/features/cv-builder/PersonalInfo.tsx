@@ -1,8 +1,8 @@
-import type { TCvSchema } from "../../types";
+import type { TCvSchema } from "./cvSchema";
 import type { UseFormRegister,FieldErrors} from "react-hook-form";
 import AdviceWrapper from "./AdviceWrapper";
-import { schemaFields } from "../../data/schemaFields";
-import { formatLabel } from "../../lib/utils";
+import { schemaFields } from "./schemaFields";
+import { formatLabel } from "../../shared/utils/formatLabel";
 
 export default function PersonalInfo({
   register,

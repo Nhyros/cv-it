@@ -29,7 +29,9 @@ export default function Hero(){
           transition={{ duration: 0.6 }}
         >
           Start your job journey with a{" "}
-          <span className=" text-5xl text-purple-600 drop-shadow-purple-600 drop-shadow-2xl font-extrabold">good CV</span>
+          <span className="inline-block text-5xl font-extrabold text-purple-600 dark:text-purple-400 transition-all duration-300 hover:drop-shadow-[0_8px_16px_rgba(147,51,234,0.35)]">
+            good CV
+          </span>
         </motion.h2>
 
         <motion.p
